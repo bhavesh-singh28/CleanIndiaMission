@@ -6,6 +6,12 @@ An intelligent, multi-platform ecosystem designed to report, verify, assign, and
 
 ---
 
+## 🖼️ Project Poster
+
+![AI-Powered Smart Cleanliness Monitoring and Complaint Management System Poster](Smart_Cleanliness_Monitoring_Poster.png)
+
+---
+
 ## 📸 Product Showcase
 
 ### 🏠 Web Landing Page
