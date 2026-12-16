@@ -1,7 +1,5 @@
 # 🇮🇳 Clean India Mission (Swachh Bharat) Dashboard
 
-![Clean India Mission Banner](clean_india_banner.png)
-
 An intelligent, multi-platform ecosystem designed to report, verify, assign, and track waste management across cities in India. The platform consists of a **Node.js/Express Backend** with automated proximity-based worker routing, a **FastAPI AI Module** using TensorFlow for automatic waste classification, a **React/Vite Frontend** with Leaflet heatmaps, and a **Jetpack Compose Android Mobile App**.
 
 ---
